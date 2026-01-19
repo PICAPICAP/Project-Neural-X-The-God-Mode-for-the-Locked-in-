@@ -237,3 +237,23 @@ Users of this framework are prohibited from applying it in a manner that infring
 [SEO 關鍵字]
 
 Neural Sovereignty Ethical BCI Framework Anti-Digital Labor Protocol Paralympic Mind Ethics Neural-X Freedom Clause Voluntary Neural Encoding Mind-Sport vs Digital Slavery
+
+
+🛡️ Defensive Open-Source & Patent Peace
+
+開源防衛與專利和平聲明
+
+EN:
+Establishment of Prior Art: By publishing this framework, all concepts—including Neural Macros, Visual-Intent Closing Loops, and ErrPs Interception—are hereby dedicated to the public domain as Prior Art.
+
+Anti-Troll Clause: No entity may claim patent ownership over the core logical flow of Neural-X described herein. Any attempt to privatize these foundational "Human Rights Tech" concepts will be met with the full defensive force of the Open Source community.
+
+Mental Property vs. Intellectual Property: We believe the way a human interacts with their own brain is an Inalienable Right, not a patentable commodity.
+
+繁中：
+確立先前技術： 透過發布此框架，所有概念——包括 神經巨集 (Neural Macros)、視覺-意圖閉環 以及 ErrPs 攔截——特此作為「先前技術」貢獻給公共領域。
+
+反專利流氓條款： 任何實體均不得對此處所述的 Neural-X 核心邏輯流聲稱擁有專利權。任何試圖將這些基礎「人權技術」私有化的行為，都將面臨開源社群的完整防禦反擊。
+
+心智財產權 vs. 知識產權： 我們認為，人類與自己大腦互動的方式是 不可剝奪的權利，而非可申請專利的商品。
+
